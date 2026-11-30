@@ -37,7 +37,7 @@ Useful areas in `featureframework-paper` include:
 - `paper.lifecycle` — owned tasks, listeners, and feature resource scope;
 - `paper.command` — feature-owned commands and Brigadier integration;
 - `paper.localization` and `paper.log` — platform message/logging adapters;
-- `paper.ui` — inventory/menu UI support from `featureframework-paper-toolkit`;
+- `paper.ui` — HUD helpers from `featureframework-paper-toolkit`;
 - optional PlaceholderAPI, ViaVersion, DataProvider, and DataRegistry adapters from `featureframework-paper-integrations`.
 
 `PaperFeatureResources` is the main entry point for feature-owned tasks, commands, listeners, data, caches, GUIs, and services.

@@ -1,12 +1,10 @@
 # Paper UI and Platform Adapters
 
-The Paper module contains platform-specific helpers that cannot live in the shared module, including inventory/menu UI support, command/Brigadier integration, packets, registries, time/clock helpers, previews, and toast/UI adapters.
+The Paper module provides platform-specific helpers for command and Brigadier integration, packets, registries, time, and HUD adapters.
 
-## GUI ownership
+## Application UI ownership
 
-`PaperFeatureResources` owns a `FeatureGUIManager`. Menus created for one feature should stay under that feature's resource scope so they are shut down with it.
-
-Avoid storing plugin-global references to a feature-owned menu after the feature can be reloaded or recreated.
+Applications own their inventory menus and previews. Use `PaperFeatureResources` to register UI listeners, schedule updates and close feature-owned views during teardown. Keep each inventory session scoped to the feature that opened it.
 
 ## Time helpers
 
